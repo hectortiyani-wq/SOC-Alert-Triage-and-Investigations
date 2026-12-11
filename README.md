@@ -26,4 +26,4 @@ Alert triage · Log analysis · Threat intelligence enrichment · Evidence corre
 
 ## Scope and limitations
 
-All cases are simulated training exercises, not production incidents or professional SOC employment. These summaries are adapted from my original July 2026 SOC Analysis & Triage reports. Raw indicators, exploit strings, platform screenshots, assessment answers and original PDFs are excluded. The underlying logs have not been independently revalidated for this portfolio edition.
+All cases are simulated training exercises, not production incidents or professional SOC employment. These summaries are adapted from my original July 2026 SOC Analysis & Triage reports. Raw indicators, exploit strings, assessment answers and original PDFs are excluded. Selected redacted screenshots are being prepared separately; see the [supporting evidence index](evidence/README.md) for source references, upload status and limitations. The underlying logs have not been independently revalidated for this portfolio edition.
