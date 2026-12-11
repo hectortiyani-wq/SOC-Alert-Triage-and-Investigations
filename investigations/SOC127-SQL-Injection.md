@@ -13,6 +13,20 @@ A suspicious HTTP request targeted an internal web application. Request content 
 3. Correlated proxy and HTTP transaction records to establish that the request reached the application.
 4. Reviewed endpoint inventory and found that the affected web server was not available for direct containment through the console.
 
+### Supporting screenshots
+
+![Redacted SOC127 alert overview](../evidence/SOC127-01-alert-overview.png)
+
+*Figure 1 — Alert overview and incident identification (original report, p. 9).*
+
+![Redacted SOC127 proxy event](../evidence/SOC127-02-proxy-event.png)
+
+*Figure 2 — Proxy event metadata and destination port (p. 10).*
+
+![Redacted SOC127 HTTP response](../evidence/SOC127-03-http-response.png)
+
+*Figure 3 — HTTP response status, response size and automated tool user-agent (p. 11). HTTP 200 does not establish successful database compromise.*
+
 ## Verdict and response
 
 The alert was classified as a true positive and escalated to Tier 2 in the simulation. A successful HTTP response was not treated as proof of database compromise. Direct endpoint containment was not performed because the server was unavailable in the inventory.
@@ -26,4 +40,4 @@ The alert was classified as a true positive and escalated to Tier 2 in the simul
 
 ## Evidence boundaries
 
-Adapted from the original SOC127 report, pages 2–5 and 8–9. The report's appendix describes supporting screenshots of the alert, proxy records, HTTP data, endpoint inventory and simulated closure. Raw evidence and assessment answers are not included here.
+Adapted from the original SOC127 report, pages 2–5 and 8–9. The report's appendix describes supporting screenshots of the alert, proxy records, HTTP data, endpoint inventory and simulated closure. Selected redacted screenshots are included above; raw evidence and assessment answers are excluded. See the [evidence index](../evidence/README.md).
